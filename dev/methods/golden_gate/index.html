@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Complete guide to Golden Gate Assembly in OpenCloning. Learn about MoClo modular cloning, type II restriction enzymes like BsaI, and how to plan multi-fragment assemblies.">
+        <meta name="description" content="Complete guide to Golden Gate Assembly in OpenCloning. Learn about MoClo modular cloning, type IIS restriction enzymes like BsaI, and how to plan multi-fragment assemblies.">
       
       
         <meta name="author" content="Manuel Lera Ramirez">
@@ -65,7 +65,7 @@
 <meta property="og:url" content="https://docs.opencloning.org/dev/methods/golden_gate/" />
 <meta property="og:title" content="Golden Gate Assembly - OpenCloning Documentation" />
 <meta property="og:description"
-  content="Complete guide to Golden Gate Assembly in OpenCloning. Learn about MoClo modular cloning, type II restriction enzymes like BsaI, and how to plan multi-fragment assemblies." />
+  content="Complete guide to Golden Gate Assembly in OpenCloning. Learn about MoClo modular cloning, type IIS restriction enzymes like BsaI, and how to plan multi-fragment assemblies." />
 <meta property="og:image" content="https://docs.opencloning.org/dev/assets/oc_logo.svg" />
 <meta property="og:site_name" content="OpenCloning Documentation" />
 
@@ -74,12 +74,12 @@
 <meta name="twitter:url" content="https://docs.opencloning.org/dev/methods/golden_gate/" />
 <meta name="twitter:title" content="Golden Gate Assembly - OpenCloning Documentation" />
 <meta name="twitter:description"
-  content="Complete guide to Golden Gate Assembly in OpenCloning. Learn about MoClo modular cloning, type II restriction enzymes like BsaI, and how to plan multi-fragment assemblies." />
+  content="Complete guide to Golden Gate Assembly in OpenCloning. Learn about MoClo modular cloning, type IIS restriction enzymes like BsaI, and how to plan multi-fragment assemblies." />
 <meta name="twitter:image" content="https://docs.opencloning.org/dev/assets/oc_logo.svg" />
 
 
 <meta name="description"
-  content="Complete guide to Golden Gate Assembly in OpenCloning. Learn about MoClo modular cloning, type II restriction enzymes like BsaI, and how to plan multi-fragment assemblies." />
+  content="Complete guide to Golden Gate Assembly in OpenCloning. Learn about MoClo modular cloning, type IIS restriction enzymes like BsaI, and how to plan multi-fragment assemblies." />
 <meta name="author" content="Manuel Lera Ramirez" />
 <link rel="canonical" href="https://docs.opencloning.org/dev/methods/golden_gate/" />
 
@@ -89,7 +89,7 @@
     "@context": "https://schema.org",
     "@type": "TechArticle",
     "headline": "Golden Gate Assembly",
-    "description": "Complete guide to Golden Gate Assembly in OpenCloning. Learn about MoClo modular cloning, type II restriction enzymes like BsaI, and how to plan multi-fragment assemblies.",
+    "description": "Complete guide to Golden Gate Assembly in OpenCloning. Learn about MoClo modular cloning, type IIS restriction enzymes like BsaI, and how to plan multi-fragment assemblies.",
     "url": "https://docs.opencloning.org/dev/methods/golden_gate/",
     "author": {
       "@type": "Organization",
@@ -1463,12 +1463,12 @@
 
 <h1 id="golden-gate-assembly">Golden Gate Assembly<a class="headerlink" href="#golden-gate-assembly" title="Permanent link">&para;</a></h1>
 <h2 id="what-is-golden-gate-assembly">What is Golden Gate Assembly?<a class="headerlink" href="#what-is-golden-gate-assembly" title="Permanent link">&para;</a></h2>
-<p>A Golden Gate Assembly is just a restriction / ligation reaction that uses type II restriction enzymes, like BsaI. In these enzymes, the recognition site is different from the cut site, so you can generate any type of overhang for them. See the example below for BsaI, where the recognition site <code>GGTCTC</code> is different from the place they cut.</p>
+<p>A Golden Gate Assembly is just a restriction / ligation reaction that uses type IIS restriction enzymes, like BsaI. These enzymes cut outside their recognition site (unlike EcoRI, for instance, which cuts inside it), so you can generate any type of overhang with them. See the example below for BsaI, where the recognition site <code>GGTCTC</code> is different from the place they cut.</p>
 <div class="img-container" style="max-width: 400px">
 <p><img alt="Diagram showing BsaI type II restriction enzyme recognition site and cut site" src="../../assets/methods/golden_gate_BsaI.png" /></p>
 </div>
 <h3 id="moclo-modular-cloning">MoClo / Modular cloning<a class="headerlink" href="#moclo-modular-cloning" title="Permanent link">&para;</a></h3>
-<p>MoClo kits contain plasmids that follow a convention or "syntax". Sets of plasmids within the kit contain the same type of "part". For instance: promoters, coding sequences, RBS, terminators, etc. Plasmids containing parts of the same type, when cut with a type II restriction enzyme, always generate the same overhangs.</p>
+<p>MoClo kits contain plasmids that follow a convention or "syntax". Sets of plasmids within the kit contain the same type of "part". For instance: promoters, coding sequences, RBS, terminators, etc. Plasmids containing parts of the same type, when cut with a type IIS restriction enzyme, always generate the same overhangs.</p>
 <p>For example, in the <a href="https://doi.org/10.1021/acssynbio.5b00124">CIDAR kit</a>, plasmids that contain promoters always produce a fragment containing the promoter flanked with <code>GGAG</code> and <code>ATGA</code> 5' overhangs when cut with BsaI.</p>
 <div class="img-container" style="max-width: 400px">
 <p><img alt="Diagram showing CIDAR MoClo kit syntax with promoter overhangs" src="../../assets/methods/golden_gate_CIDAR.png" /></p>

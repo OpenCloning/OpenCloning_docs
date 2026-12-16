@@ -61,6 +61,8 @@
 
     
 
+
+
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.opencloning.org/dev/primer_design/" />
 <meta property="og:title" content="Primer design - OpenCloning Documentation" />
@@ -82,6 +84,7 @@
   content="Comprehensive guide to primer design in OpenCloning. Learn how to design primers for PCR, Gateway cloning, Golden Gate assembly, and other molecular cloning methods with automatic melting temperature calculations." />
 <meta name="author" content="Manuel Lera Ramirez" />
 <link rel="canonical" href="https://docs.opencloning.org/dev/primer_design/" />
+
 
 
 <script type="application/ld+json">
@@ -106,6 +109,7 @@
     }
   }
   </script>
+
 
   </head>
   
@@ -1572,13 +1576,13 @@
 </div>
 
 <h3 id="designing-primers-to-circularize-a-single-fragment-using-gibson-assembly">Designing primers to circularize a single fragment using Gibson Assembly<a class="headerlink" href="#designing-primers-to-circularize-a-single-fragment-using-gibson-assembly" title="Permanent link">&para;</a></h3>
-<p>When you are in the PCR form, and you select <code>Design primers</code>, then <code>Gibson Assembly</code>, don't select any other input sequence, and click <code>Design primers</code>. Don't forget to select <code>Circular Assembly</code> in the <code>Other settings</code> field of the primer design form.</p>
+<p>When you are in the PCR form, and you select <code>Design primers</code>, then <code>Gibson Assembly</code>, don't select any other input sequence, and click <code>Design primers</code>. <code>Circular assembly</code> is already selected.</p>
 <h2 id="primer-design-for-in-vivo-assembly">Primer design for In Vivo Assembly<a class="headerlink" href="#primer-design-for-in-vivo-assembly" title="Permanent link">&para;</a></h2>
-<p>The process is similar to Gibson Assembly, simply select "In Vivo Assembly" in the primer design form.</p>
+<p>The process is similar to Gibson Assembly, simply select <code>In vivo Assembly</code> in the primer design form.</p>
 <h2 id="primer-design-for-in-fusion-cloning">Primer design for In-Fusion Cloning<a class="headerlink" href="#primer-design-for-in-fusion-cloning" title="Permanent link">&para;</a></h2>
-<p>The process is similar to Gibson Assembly, simply select "In-Fusion Cloning" in the primer design form.</p>
+<p>The process is similar to Gibson Assembly, simply select <code>In-Fusion</code> in the primer design form.</p>
 <h2 id="primer-design-for-overlap-extension-pcr">Primer design for Overlap Extension PCR<a class="headerlink" href="#primer-design-for-overlap-extension-pcr" title="Permanent link">&para;</a></h2>
-<p>The process is similar to Gibson Assembly, use the Gibson Assembly primer design form, then change the method to "Overlap Extension PCR".</p>
+<p>The primers are the same as for Gibson Assembly: design them with the <code>Gibson Assembly</code> primer design form (unselect <code>Circular assembly</code> for a linear product). Once the primers are designed and the PCRs that feed into the Gibson assembly are created, go to the Gibson assembly step in the <code>Cloning</code> tab and change its type to <code>Join overlap extension PCR fragments</code>.</p>
 <h2 id="primer-design-for-golden-gate-assembly">Primer design for Golden Gate Assembly<a class="headerlink" href="#primer-design-for-golden-gate-assembly" title="Permanent link">&para;</a></h2>
 <p>Coming soon</p>
 <h2 id="primer-design-for-gateway-cloning">Primer design for Gateway Cloning<a class="headerlink" href="#primer-design-for-gateway-cloning" title="Permanent link">&para;</a></h2>

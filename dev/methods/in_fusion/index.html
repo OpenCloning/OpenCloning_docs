@@ -61,6 +61,8 @@
 
     
 
+
+
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.opencloning.org/dev/methods/in_fusion/" />
 <meta property="og:title" content="In-Fusion Cloning - OpenCloning Documentation" />
@@ -82,6 +84,7 @@
   content="Guide to In-Fusion Cloning in OpenCloning. Learn how to join DNA fragments with short terminal homologies using overlap-based assembly similar to Gibson Assembly." />
 <meta name="author" content="Manuel Lera Ramirez" />
 <link rel="canonical" href="https://docs.opencloning.org/dev/methods/in_fusion/" />
+
 
 
 <script type="application/ld+json">
@@ -106,6 +109,7 @@
     }
   }
   </script>
+
 
   </head>
   
@@ -1392,7 +1396,7 @@
 <li>The product is transformed into bacteria that anneal and repair the fragments, producing a circular plasmid.</li>
 </ul>
 <h2 id="how-to-plan-in-fusion-using-opencloning">How to plan In-Fusion using OpenCloning<a class="headerlink" href="#how-to-plan-in-fusion-using-opencloning" title="Permanent link">&para;</a></h2>
-<p>Like any other cloning method, click on the plus icon below a sequence in the <code>Cloning</code> tab and select <code>In-Fusion Cloning</code>. Then, select the sequences to combine in the <code>Assembly inputs</code> field. OpenCloning evaluates adjacent fragments for sufficient homologous overlaps in the intended orientation and proposes valid assemblies.</p>
+<p>Like any other cloning method, click on the plus icon below a sequence in the <code>Cloning</code> tab and select <code>In-Fusion</code>. Then, select the sequences to combine in the <code>Assembly inputs</code> field. The <code>Minimal homology length</code> is 20 bp by default: lower it to 15 if your overlaps are 15 bp long. OpenCloning evaluates adjacent fragments for sufficient homologous overlaps in the intended orientation and proposes valid assemblies.</p>
 <!-- TODO: capture an animation of the In-Fusion Cloning workflow (methods/in_fusion.gif) -->
 
 <p>If you need to add overlaps by PCR before assembly, see <a href="../../primer_design/#primer-design-for-gibson-assembly">Primer design for Gibson assembly</a>. The same style of terminal overlaps is used for In‑Fusion.</p>

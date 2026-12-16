@@ -61,6 +61,8 @@
 
     
 
+
+
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.opencloning.org/dev/methods/restriction_ligation/" />
 <meta property="og:title" content="Restriction / Ligation - OpenCloning Documentation" />
@@ -82,6 +84,7 @@
   content="Complete guide to restriction and ligation cloning in OpenCloning. Learn how to cut DNA with restriction enzymes and ligate fragments with complementary overhangs." />
 <meta name="author" content="Manuel Lera Ramirez" />
 <link rel="canonical" href="https://docs.opencloning.org/dev/methods/restriction_ligation/" />
+
 
 
 <script type="application/ld+json">
@@ -106,6 +109,7 @@
     }
   }
   </script>
+
 
   </head>
   
@@ -1495,7 +1499,7 @@
 
 <h2 id="partially-digested-products-internal-restriction-sites">Partially digested products / internal restriction sites<a class="headerlink" href="#partially-digested-products-internal-restriction-sites" title="Permanent link">&para;</a></h2>
 <p>If your fragment contains an internal restriction site that you did not notice, the products including it will be filtered out by OpenCloning, because they correspond to partial digestion rather than complete digestion of a single molecule.</p>
-<p>If you intentionally want to model the product resulting from partial digestion, you can do so by passing the same input sequence twice. This lets OpenCloning combine products coming from two independently digested copies of the same starting sequence.</p>
+<p>If you intentionally want to model the product resulting from partial digestion, you can do so by <a href="../../importing_sequences/#copying-an-existing-sequence-reusing-a-sequence">copying the sequence</a>, and using one fragment from each copy. This lets OpenCloning combine products coming from two independently digested copies of the same starting sequence.</p>
 <!--partially-digested-products-end-->
 
 <h2 id="extra-info">Extra info<a class="headerlink" href="#extra-info" title="Permanent link">&para;</a></h2>

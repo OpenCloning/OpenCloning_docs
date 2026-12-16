@@ -61,6 +61,8 @@
 
     
 
+
+
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.opencloning.org/dev/methods/in_vivo_assembly/" />
 <meta property="og:title" content="In Vivo Assembly - OpenCloning Documentation" />
@@ -82,6 +84,7 @@
   content="Learn how to plan In Vivo Assembly (IVA) cloning in OpenCloning. Use homologous recombination in host cells to join multiple DNA fragments with short overlaps." />
 <meta name="author" content="Manuel Lera Ramirez" />
 <link rel="canonical" href="https://docs.opencloning.org/dev/methods/in_vivo_assembly/" />
+
 
 
 <script type="application/ld+json">
@@ -106,6 +109,7 @@
     }
   }
   </script>
+
 
   </head>
   
@@ -1421,9 +1425,9 @@
 <h2 id="what-is-in-vivo-assembly">What is In Vivo Assembly?<a class="headerlink" href="#what-is-in-vivo-assembly" title="Permanent link">&para;</a></h2>
 <p>In Vivo Assembly (IVA) uses the host cell's homologous recombination machinery to join multiple DNA fragments that share short homologous overlaps at their ends. Instead of assembling the DNA in a tube (like Gibson), fragments are co-transformed and the cell repairs and stitches them together.</p>
 <div class="img-container" style="max-width: 400px">
-<p><img alt="Schematic diagram showing in vivo assembly of plasmids using 60 bp synthetic homologous overlaps" src="../../assets/methods/in_vivo_assembly.gif" /></p>
+<p><img alt="Schematic diagram showing in vivo assembly of plasmids using 60 bp synthetic homologous overlaps" loading="lazy" src="../../assets/methods/in_vivo_assembly_kuijpers.jpg" /></p>
 <div class="img-footer">
-<p>From <a href="https://doi.org/10.1186/1475-2859-12-47">doi:10.1186/1475-2859-12-47</a></p>
+<p>From Kuijpers et al. 2013 <a href="https://doi.org/10.1186/1475-2859-12-47">doi:10.1186/1475-2859-12-47</a> <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p>
 </div>
 </div>
 <ul>
@@ -1436,7 +1440,7 @@
 <div class="img-container" style="max-width: 700px">
 <p><img alt="Animation demonstrating In Vivo Assembly workflow in OpenCloning interface" src="../../assets/methods/in_vivo_assembly.gif" /></p>
 </div>
-<p>If you need to add overlaps to your fragments by PCR before IVA, see <a href="../../primer_design/#primer-design-for-gibson-assembly">Primer design for Gibson assembly</a>. The process is similar, simply select "In Vivo Assembly" in the primer design form.</p>
+<p>If you need to add overlaps to your fragments by PCR before IVA, see <a href="../../primer_design/#primer-design-for-gibson-assembly">Primer design for Gibson assembly</a>. The process is similar, simply select <code>In vivo Assembly</code> in the primer design form.</p>
 <h3 id="tips-and-troubleshooting">Tips and troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h3>
 <ul>
 <li>If you get too many assemblies, increase the minimum required overlap length to reduce spurious joins.</li>

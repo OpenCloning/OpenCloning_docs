@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 # The Sitemap line is added when deploying (.github/workflows/docs-deploy.yml)
+Sitemap: https://docs.opencloning.org/3.2/sitemap.xml

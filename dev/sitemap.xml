@@ -2,126 +2,130 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://docs.opencloning.org/dev/</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://docs.opencloning.org/dev/annotating_sequences/</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://docs.opencloning.org/dev/assembler/</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://docs.opencloning.org/dev/contributing/</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://docs.opencloning.org/dev/exporting/</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://docs.opencloning.org/dev/goldenbraid/</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://docs.opencloning.org/dev/importing_sequences/</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://docs.opencloning.org/dev/interface/</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://docs.opencloning.org/dev/primer_design/</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://docs.opencloning.org/dev/primers/</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.opencloning.org/dev/privacy/</loc>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://docs.opencloning.org/dev/running_your_own_instance/</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://docs.opencloning.org/dev/sequencing_data/</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://docs.opencloning.org/dev/settings/</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://docs.opencloning.org/dev/syntax_builder/</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://docs.opencloning.org/dev/templates/</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://docs.opencloning.org/dev/methods/cre_loxp/</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://docs.opencloning.org/dev/methods/crispr_hdr/</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://docs.opencloning.org/dev/methods/gateway/</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://docs.opencloning.org/dev/methods/gibson/</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://docs.opencloning.org/dev/methods/golden_gate/</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://docs.opencloning.org/dev/methods/homologous_recombination/</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://docs.opencloning.org/dev/methods/in_fusion/</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://docs.opencloning.org/dev/methods/in_vivo_assembly/</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://docs.opencloning.org/dev/methods/oligonucleotide_hybridization/</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://docs.opencloning.org/dev/methods/overlap_extension/</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://docs.opencloning.org/dev/methods/pcr/</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://docs.opencloning.org/dev/methods/phage_recombinases/</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://docs.opencloning.org/dev/methods/polymerase_extension/</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://docs.opencloning.org/dev/methods/restriction_ligation/</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://docs.opencloning.org/dev/methods/reverse_complement/</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
     <url>
          <loc>https://docs.opencloning.org/dev/methods/templateless_pcr/</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-17</lastmod>
     </url>
 </urlset>

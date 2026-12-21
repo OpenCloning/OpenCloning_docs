@@ -1,0 +1,1761 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Learn how to import DNA sequences into OpenCloning from various sources including drag-and-drop files, AddGene, NCBI genome databases, and manual entry. Supports FASTA, GenBank, SnapGene, and ApE file formats.">
+      
+      
+        <meta name="author" content="Manuel Lera Ramirez">
+      
+      
+        <link rel="canonical" href="https://docs.opencloning.org/3.5/importing_sequences/">
+      
+      
+        <link rel="prev" href="..">
+      
+      
+        <link rel="next" href="../interface/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Importing sequences - OpenCloning Documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        
+        <link rel="stylesheet" href="../assets/external/fonts.googleapis.com/css.49ea35f2.css">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+<script async defer src="https://cloud.umami.is/script.js" data-website-id="4a7654bd-8d6c-4144-9679-07f19de0e530"></script>
+
+    
+
+
+
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://docs.opencloning.org/3.5/importing_sequences/" />
+<meta property="og:title" content="Importing sequences - OpenCloning Documentation" />
+<meta property="og:description"
+  content="Learn how to import DNA sequences into OpenCloning from various sources including drag-and-drop files, AddGene, NCBI genome databases, and manual entry. Supports FASTA, GenBank, SnapGene, and ApE file formats." />
+<meta property="og:image" content="https://docs.opencloning.org/3.5/assets/oc_logo.svg" />
+<meta property="og:site_name" content="OpenCloning Documentation" />
+
+
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:url" content="https://docs.opencloning.org/3.5/importing_sequences/" />
+<meta name="twitter:title" content="Importing sequences - OpenCloning Documentation" />
+<meta name="twitter:description"
+  content="Learn how to import DNA sequences into OpenCloning from various sources including drag-and-drop files, AddGene, NCBI genome databases, and manual entry. Supports FASTA, GenBank, SnapGene, and ApE file formats." />
+<meta name="twitter:image" content="https://docs.opencloning.org/3.5/assets/oc_logo.svg" />
+
+
+<meta name="description"
+  content="Learn how to import DNA sequences into OpenCloning from various sources including drag-and-drop files, AddGene, NCBI genome databases, and manual entry. Supports FASTA, GenBank, SnapGene, and ApE file formats." />
+<meta name="author" content="Manuel Lera Ramirez" />
+<link rel="canonical" href="https://docs.opencloning.org/3.5/importing_sequences/">
+
+
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Importing sequences",
+    "description": "Learn how to import DNA sequences into OpenCloning from various sources including drag-and-drop files, AddGene, NCBI genome databases, and manual entry. Supports FASTA, GenBank, SnapGene, and ApE file formats.",
+    "url": "https://docs.opencloning.org/3.5/importing_sequences/",
+    "author": {
+      "@type": "Organization",
+      "name": "Manuel Lera Ramirez",
+      "url": "https://github.com/OpenCloning/OpenCloning"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Manuel Lera Ramirez",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://docs.opencloning.org/3.5/assets/oc_logo.svg"
+      }
+    }
+  }
+  </script>
+
+
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#importing-sequences" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+      <div data-md-color-scheme="default" data-md-component="outdated" hidden>
+        
+      </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="OpenCloning Documentation" class="md-header__button md-logo" aria-label="OpenCloning Documentation" data-md-component="logo">
+      
+  <img src="../assets/oc_logo.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            OpenCloning Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Importing sequences
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/OpenCloning/OpenCloning" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="OpenCloning Documentation" class="md-nav__button md-logo" aria-label="OpenCloning Documentation" data-md-component="logo">
+      
+  <img src="../assets/oc_logo.svg" alt="logo">
+
+    </a>
+    OpenCloning Documentation
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/OpenCloning/OpenCloning" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Importing sequences
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Importing sequences
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#loading-your-own-files" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Loading your own files
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Loading your own files">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#drag-and-drop" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Drag-and-drop
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#use-submit-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Use "Submit file"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#use-file-load-cloning-history-from-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Use "File &gt; Load cloning history from file"
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#copying-an-existing-sequence-reusing-a-sequence" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Copying an existing sequence / reusing a sequence.
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#loading-sequences-from-a-repository" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Loading sequences from a repository
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#loading-genome-sequences-from-ncbi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Loading genome sequences from NCBI
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#manually-adding-sequences" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Manually adding sequences
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#loading-sequences-from-an-electronic-lab-notebook" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Loading sequences from an Electronic Lab Notebook
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#loading-sequences-stored-as-static-files-in-the-server" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Loading sequences stored as static files in the server
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../interface/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The OpenCloning interface
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../primers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Primers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../exporting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Exporting sequences and workflows
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Supported methods
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Supported methods
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../methods/cre_loxp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cre/LoxP
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../methods/crispr_hdr/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CRISPR-HDR
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../methods/gateway/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Gateway Cloning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../methods/gibson/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Gibson Assembly
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../methods/golden_gate/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Golden Gate Assembly
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../methods/homologous_recombination/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Homologous Recombination
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../methods/in_vivo_assembly/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    In Vivo Assembly
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../methods/in_fusion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    In-Fusion Cloning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../methods/overlap_extension/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overlap Extension PCR
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../methods/oligonucleotide_hybridization/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Oligonucleotide hybridization
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../methods/pcr/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PCR
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../methods/phage_recombinases/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Phage Recombinases
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../methods/polymerase_extension/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Polymerase extension of overhangs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../methods/restriction_ligation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Restriction / Ligation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../methods/reverse_complement/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reverse Complement
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../methods/templateless_pcr/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Templateless PCR
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../primer_design/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Primer design
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sequencing_data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sequencing data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../annotating_sequences/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Annotating sequences
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../assembler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Assembler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../syntax_builder/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Syntax Builder
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../templates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Templates
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../running_your_own_instance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Running your own instance
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../contributing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contributing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../privacy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Privacy policy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_17" >
+        
+          
+          <label class="md-nav__link" for="__nav_17" id="__nav_17_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Misc
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_17_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_17">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Misc
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../goldenbraid/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How does GoldenBraid assembly work?
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#loading-your-own-files" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Loading your own files
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Loading your own files">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#drag-and-drop" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Drag-and-drop
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#use-submit-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Use "Submit file"
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#use-file-load-cloning-history-from-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Use "File &gt; Load cloning history from file"
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#copying-an-existing-sequence-reusing-a-sequence" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Copying an existing sequence / reusing a sequence.
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#loading-sequences-from-a-repository" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Loading sequences from a repository
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#loading-genome-sequences-from-ncbi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Loading genome sequences from NCBI
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#manually-adding-sequences" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Manually adding sequences
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#loading-sequences-from-an-electronic-lab-notebook" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Loading sequences from an Electronic Lab Notebook
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#loading-sequences-stored-as-static-files-in-the-server" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Loading sequences stored as static files in the server
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+    <a href="https://github.com/OpenCloning/OpenCloning/edit/master/docs/docs/importing_sequences.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="importing-sequences">Importing sequences<a class="headerlink" href="#importing-sequences" title="Permanent link">&para;</a></h1>
+<p>You can load sequences into OpenCloning from many places. You can either drag-and-drop files, or use the import sequence form. If you want to load more than one sequence via sequence form, you can add more "lanes" by clicking on the + button.</p>
+<div class="img-container" style="max-width: 500px">
+<p><img alt="Animation showing how to add multiple sequence import lanes in OpenCloning" src="../assets/importing_sequences_add_lanes.gif" /></p>
+</div>
+<h2 id="loading-your-own-files">Loading your own files<a class="headerlink" href="#loading-your-own-files" title="Permanent link">&para;</a></h2>
+<h3 id="drag-and-drop">Drag-and-drop<a class="headerlink" href="#drag-and-drop" title="Permanent link">&para;</a></h3>
+<p>The easiest way to load your files is to drag and drop your files into the application. You can drop:</p>
+<ul>
+<li>Multiple sequence files: FASTA (<code>.fasta</code>, <code>.fa</code>), GenBank (<code>.gb</code>, <code>.gbk</code>), SnapGene (<code>.dna</code>), ApE (<code>.ape</code>).<blockquote>
+<p>If a FASTA or GenBank file contains multiple sequences, all of them are loaded.</p>
+</blockquote>
+</li>
+<li>A single <code>.json</code> or <code>.zip</code> file containing a cloning strategy (see <a href="../exporting/#download-cloning-history">exporting docs</a>).</li>
+<li>If you import a single <code>.dna</code> file, OpenCloning will try to parse the SnapGene history. If it does not contain manual edits (only cloning steps), it will be able to do so.</li>
+</ul>
+<div class="img-container" style="max-width: 500px">
+<p><img alt="Animation demonstrating drag-and-drop file import functionality in OpenCloning" src="../assets/importing_sequences_drop.gif" /></p>
+</div>
+<h3 id="use-submit-file">Use "Submit file"<a class="headerlink" href="#use-submit-file" title="Permanent link">&para;</a></h3>
+<p>You can load an individual file, by selecting "Submit file" in "Source type". This allows some extra options:</p>
+<ul>
+<li>If you tick the option <code>Circularize</code>, the sequence will be circularized. This can be useful if you are loading a plasmid from a FASTA file, where topology is not specified, or if you have a genbank file with a plasmid with wrong topology in the metadata.</li>
+<li>If you tick the option <code>Extract subsequence</code>, you can load a part of the sequence provided in the file by indicating the start and end positions. This is particularly useful if you are using a file that contains a large sequence, such as a chromosome.</li>
+<li>If the file contains multiple sequences, you will be able to select which one to load.</li>
+</ul>
+<div class="img-container" style="max-width: 300px">
+<p><img alt="Screenshot of sequence import form showing source type selection and options" src="../assets/importing_sequences_source.png" /></p>
+</div>
+<h3 id="use-file-load-cloning-history-from-file">Use "File &gt; Load cloning history from file"<a class="headerlink" href="#use-file-load-cloning-history-from-file" title="Permanent link">&para;</a></h3>
+<p>If you want to load a <code>.json</code> or <code>.zip</code> file containing a cloning strategy, you can use the "File &gt; Load cloning history from file" menu item.</p>
+<div class="img-container" style="max-width: 200px">
+<p><img alt="Screenshot showing File menu with Load cloning history from file option" src="../assets/importing_sequences_load_cloning_history.png" /></p>
+</div>
+<h2 id="copying-an-existing-sequence-reusing-a-sequence">Copying an existing sequence / reusing a sequence.<a class="headerlink" href="#copying-an-existing-sequence-reusing-a-sequence" title="Permanent link">&para;</a></h2>
+<div class="admonition info">
+<p class="admonition-title">Ideas to improve this feature?</p>
+<p>We are not sure this is the best / only place to allow users to copy sequences, if you have ideas to make it more intuitive, please
+<a href="../contributing/">reach out</a>.</p>
+</div>
+<p>To copy an existing sequence, add a new "lane" by clicking on the + button, and select <code>Use an existing sequence</code> in the <code>Source type</code> dropdown. Then, select the sequence to copy, and click on <code>Copy sequence</code>.</p>
+<div class="img-container" style="max-width: 800px">
+<p><img alt="Screenshot showing File menu with Copy sequence option" src="../assets/importing_copy_sequence.gif" /></p>
+</div>
+<h2 id="loading-sequences-from-a-repository">Loading sequences from a repository<a class="headerlink" href="#loading-sequences-from-a-repository" title="Permanent link">&para;</a></h2>
+<p>OpenCloning can load sequences from multiple repositories. On <code>Source type</code>, select <code>Repository</code>, and choose from the list of available repositories.</p>
+<ul>
+<li>Some, like Addgene, will require you to provide an identifier. For Addgene, you can find that in the url of the plasmid page, for instance, in <code>https://www.addgene.org/39292/</code>, the id is <code>39292</code>.</li>
+<li>Others, like SEVA plasmids, will have a drop-down menu to select from options.</li>
+</ul>
+<h2 id="loading-genome-sequences-from-ncbi">Loading genome sequences from NCBI<a class="headerlink" href="#loading-genome-sequences-from-ncbi" title="Permanent link">&para;</a></h2>
+<p>On <code>Source type</code>, select <code>Genome Region</code>, which enables several options:</p>
+<div class="img-container" style="max-width: 300px">
+<p><img alt="Screenshot of genome region import form with species, assembly, and coordinate options" src="../assets/importing_sequences_genome_region.png" /></p>
+</div>
+<ul>
+<li>When using a reference genome, you can query by species and the reference genome assembly for that species will be used.</li>
+<li>If you are working with an assembly other than the reference genome, select <code>other assembly</code> and provide the assembly accession. To find your accession number, I recommend using the <a href="https://www.ncbi.nlm.nih.gov/datasets/genome">NCBI datasets Genome page</a>. You can type your species / taxon, and you will find all associated assemblies.</li>
+<li>If you select <code>Locus</code>, you will be able to use the genome annotation to find a locus of interest, for example querying by gene name. This relies on the annotation of the genome in the NCBI. If you can't find something, see if you can find it in the NCBI datasets Genome Annotation page for that assembly. For example, if you are working with assembly <code>GCA_000002945.3</code>, go to <a href="https://www.ncbi.nlm.nih.gov/datasets/gene/GCA_000002945.3/">https://www.ncbi.nlm.nih.gov/datasets/gene/GCA_000002945.3/</a>.</li>
+<li>If you select <code>Custom coordinates</code>, you will have to choose the chromosome or contig within the assembly, then select the start and end, and the strand (select <code>minus</code> if you want the reverse complement).</li>
+<li>If you want to use a sequence that is not part of an assembly (e.g. a viral genome), you can select <code>Custom coordinates in sequence accession</code>. Unfortunately so far you cannot query by annotation with this option.</li>
+</ul>
+<div class="admonition info">
+<p class="admonition-title">Problems with annotation?</p>
+<p>If you can't find the annotation you expect in the assembly, it may be that the annotation is different in the RefSeq or GenBank genome 🔍. This is rare, but it can happen!</p>
+<p>For example, the GenBank genome <code>GCA_000744395.1</code> does not have annotations, but its equivalent RefSeq genome <code>GCF_000711245.1</code> does ✨. In a case like this, OpenCloning will give you a warning and suggest to use the RefSeq genome instead.</p>
+<p>However, RefSeq and NCBI assemblies may have different annotations, and in that case you won't get a warning. If you want to find the equivalent RefSeq / NCBI, use the NCBI datasets page by replacing the assembly accession in the url <code>https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_000711245/</code>. There, you will see both accessions! 🎯</p>
+</div>
+<h2 id="manually-adding-sequences">Manually adding sequences<a class="headerlink" href="#manually-adding-sequences" title="Permanent link">&para;</a></h2>
+<p>On <code>Source type</code>, select <code>Enter manually</code>, and you will be able to add a sequence as text. It must only contain ACGT characters. You can choose whether the sequence is circular, and specify overhangs. Overhangs can contain positive and negative values. The following settings:</p>
+<div class="img-container" style="max-width: 300px">
+<p><img alt="Screenshot of manual sequence entry form with sequence text area and overhang options" src="../assets/importing_enter_manually.png" /></p>
+</div>
+<p>Would produce the sequence below. For full documentation on the meaning of overhangs, check the meaning of <code>crick_ovhg</code> and <code>watson_ovhg</code> in the <a href="https://pydna-group.github.io/pydna/modules/pydna_all.html#pydna.all.Dseq.from_full_sequence_and_overhangs">pydna documentation</a>.</p>
+<div class="highlight"><pre><span></span><code>  ttttcat  
+  |||||||  
+tcaaaagtatag
+</code></pre></div>
+<h2 id="loading-sequences-from-an-electronic-lab-notebook">Loading sequences from an Electronic Lab Notebook<a class="headerlink" href="#loading-sequences-from-an-electronic-lab-notebook" title="Permanent link">&para;</a></h2>
+<p>If you are using <a href="https://www.elabftw.net/">eLabFTW</a>, you can load and save sequences to your electronic lab notebook. To see how it works, check the <a href="https://doc.elabftw.net/opencloning.html">eLabFTW integration documentation</a>.</p>
+<h2 id="loading-sequences-stored-as-static-files-in-the-server">Loading sequences stored as static files in the server<a class="headerlink" href="#loading-sequences-stored-as-static-files-in-the-server" title="Permanent link">&para;</a></h2>
+<p>If you are running your own instance of OpenCloning (see <a href="../running_your_own_instance/">running your own instance</a>), you can mount a directory into the docker container that contains:
+* An <code>index.json</code> file with a directory of sequences and syntaxes in your repository.
+* The sequences themselves as <code>fasta</code>, <code>genbank</code>, <code>snapgene</code> or <code>ape</code> files.</p>
+<p>To see how to set this up, check the <a href="https://github.com/OpenCloning/OpenCloning/blob/master/docker-compose.yml">docker-compose.yml</a> file (<code>STATIC_CONTENT_PATH</code> env var and volumes). For an example of directory structure and <code>index.json</code> file, see the <a href="https://github.com/OpenCloning/OpenCloning/tree/master/static_content">example directory</a>.</p>
+<p>If you set this up properly, in the <code>Source type</code> dropdown when importing a sequence, you should see the option <code>Local server file</code>. Sequences can be associated with categories in the <code>index.json</code> file, and should be able to filter by category when selecting a sequence.</p>
+<div class="img-container" style="max-width: 300px">
+<p><img alt="Screenshot of sequence import form showing static content option" src="../assets/importing_local_server.png" /></p>
+</div>
+<p>You should also be able to import a syntax from the server in the <code>Assembler</code> tab when you click on <code>Load Syntax</code>.</p>
+<div class="img-container" style="max-width: 500px">
+<p><img alt="Screenshot of sequence import form showing syntax option" src="../assets/importing_local_server_syntax.png" /></p>
+</div>
+<p>Finally, when the syntax is loaded, you should be able to import multiple sequences at once in the <code>Assembler</code> tab:</p>
+<div class="img-container" style="max-width: 800px">
+<p><img alt="Screenshot of sequence import form showing multiple sequences option" src="../assets/importing_local_server_assembler.png" /></p>
+</div>
+<p>Clicking there, you will be able to select multiple sequences to import at once. You can import all sequences within the chosen category if you select <code>Select All</code> in the <code>Sequence</code> dropdown.</p>
+<div class="img-container" style="max-width: 400px">
+<p><img alt="Screenshot of sequence import form showing select all option" src="../assets/importing_local_server_assembler_select_all.png" /></p>
+</div>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["content.action.edit", "navigation.expand", "search.share"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../javascript/extra.js"></script>
+      
+    
+  </body>
+</html>
